@@ -49,7 +49,7 @@ const auth = getAuth(firebaseApp);
 let firebaseReady = false;
 const stateRef = ref(db, 'classroom/current');
 signInAnonymously(auth).then(() => { firebaseReady = true; $('connectionPill').textContent='CONNECTED'; $('connectionPill').style.background='#dcfce7'; $('connectionPill').style.color='#166534'; onValue(stateRef, snap => { const state=snap.val(); if(state) applySharedState(state); }); }).catch(err => { $('connectionPill').textContent='CONNECTION ERROR'; setStatus('joinStatus','Could not connect to Firebase. Check Firebase Authentication and database rules.','bad'); console.error(err); });
-const TEACHER_PIN = '2468';
+const TEACHER_PIN = '7392';
 const formulas = [
 {id:'rect',group:'Area · 2D',shape:'Rectangle',formula:'A = lw',prompt:'What is the area formula for a rectangle?',type:'area'},
 {id:'square',group:'Area · 2D',shape:'Square',formula:'A = s²',prompt:'What is the area formula for a square?',type:'area'},
